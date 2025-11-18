@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quién soy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Quién soy</h1>
+    <p class="subtitle">Juego de personajes bíblicos</p>
+  </header>
+
+  <main class="main">
+    <section class="controls">
+      <div class="control-group">
+        <label for="levelSelect">Nivel:</label>
+        <select id="levelSelect">
+          <option value="basico">Básico</option>
+          <option value="medio">Medio</option>
+          <option value="experto">Experto</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="modeSelect">Modo de juego:</label>
+        <select id="modeSelect">
+          <option value="nombre">Solo nombre (equipo da las pistas)</option>
+          <option value="pistas">Con pistas (adivinar el nombre)</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 id="cardTitle">Personaje</h2>
+
+      <div class="name-box">
+        <span id="nameDisplay">—</span>
+      </div>
+
+      <button id="revealBtn" class="btn secondary hidden">
+        Mostrar nombre
+      </button>
+
+      <ul id="pistasList" class="pistas-list">
+      </ul>
+
+      <div class="score">
+        Aciertos: <span id="scoreValue">0</span>
+      </div>
+
+      <div class="buttons">
+        <button id="correctBtn" class="btn success">Correcto ✅</button>
+        <button id="skipBtn" class="btn danger">Pasar ⏭️</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>
+      Basado en información bíblica publicada en 
+      <a href="https://www.jw.org" target="_blank" rel="noopener noreferrer">jw.org</a>.  
+      Descripciones resumidas, no citas textuales.
+    </small>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
